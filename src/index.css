@@ -1,0 +1,5 @@
+/* Base reset — layout tokens live in App.css */
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
